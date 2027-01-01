@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cahier des charges — Lumière Optics</title>
+  <style>
+    :root {
+      --vert: #374b3e;
+      --vert-clair: #5fc354;
+      --texte: #353535;
+      --fond: #fafff5;
+      --bordure: #bdbdbd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: var(--texte);
+      margin: 0;
+      background: var(--fond);
+      font-size: 11pt;
+      line-height: 1.5;
+    }
+    .page {
+      padding: 18mm 20mm;
+    }
+    header.cover {
+      text-align: center;
+      padding-top: 30mm;
+      page-break-after: always;
+    }
+    header.cover h1 {
+      font-size: 24pt;
+      color: var(--vert);
+      margin-bottom: 6mm;
+    }
+    header.cover .sous-titre {
+      font-size: 14pt;
+      color: var(--vert-clair);
+      font-weight: bold;
+      margin-bottom: 20mm;
+    }
+    header.cover .meta {
+      display: inline-block;
+      text-align: left;
+      border: 2px solid var(--vert);
+      border-radius: 6px;
+      padding: 8mm 12mm;
+      margin-top: 15mm;
+    }
+    header.cover .meta p { margin: 3mm 0; font-size: 12pt; }
+    h2 {
+      color: var(--vert);
+      font-size: 15pt;
+      border-bottom: 2px solid var(--vert-clair);
+      padding-bottom: 2mm;
+      margin-top: 8mm;
+      break-after: avoid;
+    }
+    h3 {
+      color: var(--vert);
+      font-size: 12.5pt;
+      margin-top: 6mm;
+      break-after: avoid;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 4mm 0;
+      font-size: 10pt;
+      break-inside: avoid;
+    }
+    th, td {
+      border: 1px solid var(--bordure);
+      padding: 2.5mm 3mm;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--vert);
+      color: #ffffff;
+    }
+    tr:nth-child(even) td { background: #effaec; }
+    .ok { color: #2e7d32; font-weight: bold; }
+    blockquote {
+      border-left: 4px solid var(--vert-clair);
+      background: #effaec;
+      margin: 4mm 0;
+      padding: 3mm 5mm;
+      font-style: italic;
+      break-inside: avoid;
+    }
+    .encadre {
+      border: 2px solid var(--vert);
+      border-radius: 6px;
+      padding: 4mm 6mm;
+      background: #ffffff;
+      break-inside: avoid;
+      margin: 4mm 0;
+    }
+    figure {
+      margin: 5mm 0;
+      text-align: center;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    figure img {
+      max-width: 100%;
+      max-height: 150mm;
+      object-fit: contain;
+      border: 1px solid var(--bordure);
+      border-radius: 4px;
+    }
+    figcaption {
+      font-size: 9pt;
+      color: #616161;
+      margin-top: 2mm;
+      font-style: italic;
+    }
+    ul { margin: 3mm 0; }
+    code {
+      font-family: Consolas, monospace;
+      font-size: 9.5pt;
+      background: #effaec;
+      padding: 0.5mm 1.5mm;
+      border-radius: 2px;
+    }
+    .pied {
+      margin-top: 6mm;
+      border-top: 1px solid var(--bordure);
+      padding-top: 3mm;
+      font-size: 9pt;
+      color: #616161;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page de garde -->
+  <header class="cover">
+    <h1>Cahier des charges</h1>
+    <div class="sous-titre">Projet « HTML, CSS, Bootstrap »</div>
+    <div style="font-size: 18pt; font-weight: bold; color: var(--texte);">Lumière Optics</div>
+    <div style="font-size: 12pt;">Site vitrine &amp; e-commerce d'un atelier de lunetterie</div>
+    <div class="meta">
+      <p><strong>Réalisé par :</strong> Jesser Chebbi</p>
+      <p><strong>Mode de travail :</strong> individuel</p>
+      <p><strong>Module :</strong> HTML, CSS, Bootstrap</p>
+      <p><strong>Année universitaire :</strong> 2026 – 2027</p>
+    </div>
+  </header>
+
+  <div class="page">
+
+    <!-- 1. Équipe -->
+    <h2>1. Équipe</h2>
+    <p>Le projet est traité d'une manière <strong>individuelle</strong>.</p>
+    <div class="encadre">
+      <p style="margin:0;"><strong>Réalisateur :</strong> Jesser Chebbi — étudiant en génie informatique, Tek-Up.</p>
+    </div>
+
+    <!-- 2. Présentation -->
+    <h2>2. Présentation du projet</h2>
+    <p><strong>Lumière Optics</strong> est un site statique pour un atelier indépendant de lunetterie
+    (fabrication artisanale de montures optiques et solaires). Le thème choisi est
+    l'<strong>e-commerce / site vitrine</strong>, parmi les sujets proposés dans le cahier des charges du module.</p>
+    <p>Le site permet au visiteur de :</p>
+    <ul>
+      <li>découvrir l'atelier et sa collection de montures sur la page d'accueil ;</li>
+      <li>parcourir le catalogue complet des montures avec leurs prix ;</li>
+      <li>simuler l'achat d'une monture et consulter un panier ;</li>
+      <li>prendre rendez-vous via un formulaire de contact.</li>
+    </ul>
+
+    <!-- 3. Consistance -->
+    <h2>3. Consistance du projet</h2>
+
+    <h3>3.1 Pages du site</h3>
+    <p>Dans le cas d'un travail individuel, il est exigé de présenter un site d'au minimum <strong>3 pages</strong>.
+    Le site comporte <strong>4 pages</strong> — l'exigence est respectée :</p>
+    <table>
+      <tr><th>#</th><th>Page</th><th>Fichier</th><th>Contenu</th></tr>
+      <tr><td>1</td><td>Accueil</td><td><code>index.html</code></td><td>Section hero, carrousel d'images, sélection de montures en cartes</td></tr>
+      <tr><td>2</td><td>Catalogue</td><td><code>frames.html</code></td><td>Grille de 6 montures avec prix, fenêtre modale de confirmation d'achat</td></tr>
+      <tr><td>3</td><td>Rendez-vous</td><td><code>visit.html</code></td><td>Formulaire de prise de rendez-vous (nom, prénom, téléphone, sexe, boutique, spécifications)</td></tr>
+      <tr><td>4</td><td>Panier</td><td><code>pannier.html</code></td><td>Récapitulatif du panier : produit, prix, quantité, bouton d'achat</td></tr>
+    </table>
+
+    <h3>3.2 Technologies utilisées</h3>
+    <ul>
+      <li><strong>HTML5</strong> — structure sémantique (<code>header</code>, <code>main</code>, <code>section</code>, <code>footer</code>, <code>nav</code>) ;</li>
+      <li><strong>CSS3</strong> — feuille de style personnalisée <code>style.css</code> : mise en page avec CSS Grid et Flexbox, couleurs et typographie personnalisées, effets au survol (hover, transitions) ;</li>
+      <li><strong>Bootstrap 5.3.3</strong> (versions acceptées : 4 et 5 — <span class="ok">✓ conforme</span>), chargé via CDN.</li>
+    </ul>
+
+    <h3>3.3 Composants Bootstrap utilisés</h3>
+    <p>L'utilisation de Bootstrap est limitée aux composants autorisés par le cahier des charges :</p>
+    <table>
+      <tr><th>Composant exigé</th><th>Utilisé</th><th>Où</th></tr>
+      <tr><td><strong>Boutons</strong></td><td class="ok">✓</td><td>Toutes les pages (<code>.btn</code>, <code>.btn-close</code>, <code>.navbar-toggler</code>)</td></tr>
+      <tr><td><strong>Carrousel</strong></td><td class="ok">✓</td><td><code>index.html</code> — carrousel d'images de la collection</td></tr>
+      <tr><td><strong>Jumbotron</strong></td><td class="ok">✓</td><td>Section hero de <code>index.html</code> et <code>frames.html</code> (la classe Jumbotron a disparu en Bootstrap 5, elle est recréée en CSS)</td></tr>
+      <tr><td><strong>Card</strong></td><td class="ok">✓</td><td><code>index.html</code> et <code>frames.html</code> — cartes des montures (<code>.card</code>, <code>.card-body</code>, <code>.card-img-top</code>)</td></tr>
+      <tr><td><strong>Alert</strong></td><td class="ok">✓</td><td>Message d'information dans la fenêtre modale de <code>frames.html</code></td></tr>
+      <tr><td><strong>Modal</strong></td><td class="ok">✓</td><td><code>frames.html</code> — fenêtre modale « Confirm your order » à l'achat d'une monture</td></tr>
+    </table>
+    <p>Composants supplémentaires autorisés : <strong>Navbar</strong> (menu responsive avec bouton burger),
+    <strong>Formulaires</strong> (<code>.form-control</code>, <code>.form-select</code>, <code>.form-check</code>).</p>
+
+    <h3>3.4 Responsive design</h3>
+    <ul>
+      <li>Navbar responsive avec menu burger (<code>.navbar-expand-lg</code>) sur mobile ;</li>
+      <li>Grilles CSS adaptatives (<code>repeat(auto-fit, minmax(250px, 1fr))</code>) pour les cartes et le pied de page ;</li>
+      <li>Meta viewport présent sur toutes les pages.</li>
+    </ul>
+
+    <!-- 4. Captures -->
+    <h2>4. Captures d'écran du site</h2>
+
+    <figure>
+      <img src="screenshots/index.png" alt="Page d'accueil">
+      <figcaption>Figure 1 — Page d'accueil (index.html) : section hero, carrousel, cartes de montures</figcaption>
+    </figure>
+
+    <figure>
+      <img src="screenshots/frames.png" alt="Page catalogue">
+      <figcaption>Figure 2 — Page catalogue (frames.html) : grille des 6 montures avec prix</figcaption>
+    </figure>
+
+    <figure>
+      <img src="screenshots/frames-modal.png" alt="Fenêtre modale d'achat">
+      <figcaption>Figure 3 — Fenêtre modale « Confirm your order » avec alerte (composants Modal et Alert)</figcaption>
+    </figure>
+
+    <figure>
+      <img src="screenshots/visit.png" alt="Formulaire de rendez-vous">
+      <figcaption>Figure 4 — Formulaire de prise de rendez-vous (visit.html)</figcaption>
+    </figure>
+
+    <figure>
+      <img src="screenshots/pannier.png" alt="Page panier">
+      <figcaption>Figure 5 — Page panier (pannier.html)</figcaption>
+    </figure>
+
+    <!-- 5. Remise -->
+    <h2>5. Remise et validation</h2>
+    <ul>
+      <li>La validation se fait par <strong>démonstration sur PC</strong> durant la dernière séance du module ;</li>
+      <li>Travail individuel : présentation de l'ensemble du site (les 4 pages).</li>
+    </ul>
+
+    <!-- 6. Git -->
+    <h2>6. Gestion de version (NB du cahier des charges)</h2>
+    <blockquote>« L'utilisation de git pour vos commit est obligatoire pour chaque personne. »</blockquote>
+    <div class="encadre">
+      <p style="margin:0;">Le projet est versionné avec <strong>Git</strong> et hébergé sur <strong>GitHub</strong> :</p>
+      <ul style="margin-bottom:0;">
+        <li>Dépôt distant : <code>github.com/j6r-t/HTML-css-BOOSTRAP</code></li>
+        <li>Branche principale : <code>main</code></li>
+        <li>L'historique des commits suit l'avancement du projet.</li>
+      </ul>
+    </div>
+
+    <div class="pied">
+      Cahier des charges — Projet « HTML, CSS, Bootstrap » — Lumière Optics — Jesser Chebbi
+    </div>
+
+  </div>
+</body>
+</html>
